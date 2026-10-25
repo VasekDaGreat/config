@@ -1,10 +1,11 @@
 function fish_greeting
-    #echo -ne '\x1b[38;5;16m'  # Set colour to primary
-    #echo '     ______           __          __  _       '
-    #echo '    / ____/___ ____  / /__  _____/ /_(_)___ _ '
-    #echo '   / /   / __ `/ _ \/ / _ \/ ___/ __/ / __ `/ '
-    #echo '  / /___/ /_/ /  __/ /  __(__  ) /_/ / /_/ /  '
-    #echo '  \____/\__,_/\___/_/\___/____/\__/_/\__,_/   '
     set_color normal
-    fastfetch --key-padding-left 5
+    chafa ~/Pictures/recodex.png
+    #chafa -s 35x20 ~/Pictures/robul.png
+    date
+    echo \n
+    echo "Battery: "
+    upower -i $(upower -e | grep 'BAT') | grep -E "state|percentage"
+    echo \n
+
 end
